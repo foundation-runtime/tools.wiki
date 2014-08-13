@@ -9,10 +9,10 @@ in the config.properties set the port the simulator will run on
 example:
 restSimulator.http.port = 5000
 
-if using sinulator as a .jar call 
+if using the simulator as a .jar call 
 com.cisco.oss.foundation.tools.simulator.rest.startup.SingleRestSimulatorStartup
 
-if using as .rpm start the service
+if using as rpm start the service
 ************************************************************************************************
 
 Usage:
@@ -20,14 +20,37 @@ Usage:
 simulator resource (8888 is the port you want to simulate):
 http://HOST:PORT/simulator/8888
 
-The expectedQueryParams will hold now a list of values for each query-param:
+add simultor example:
 
-For example:
+POST /simulator/8888 HTTP/1.1
+Host: localhost:5000
+Cache-Control: no-cache
+_________________________________________
 
-"expectedQueryParams":{"metadata":["true","false","sometimes"],"blabla":["false"]},
+Add to simulator example:
+
+PUT /simulator/8888 HTTP/1.1
+Host: localhost:5000
+Content-Type: application/json
+Cache-Control: no-cache
+
+{
+  "expectedMethod" : "GET",
+  "expectedHeaders":{"Sync-Mode":"true","Content-Type":"application/json"},
+  "expectedQueryParams":{"metadata":["true","false","sometimes"],"blabla":["false"]},
+  "expectedBody":"",
+  "expectedUrl":"/expected/url",
+  "responseCode":200,
+  "responseHeaders":{"My-Header":"My-Header-Val","Location":"www.google.com"},
+  "responseBody":"responseBodyStr",
+  "latencyMs":0
+}
+
+______________________________________________
+
 
 ************************************************************************************************
-Regular Expressions:
+Regular Expressions usage:
 
 Path params: the body will be replaced with path params which match the regex by groups: {$1} first match {$2} second match etc.
 Query params: the body will be replaced with query params which match the regex by param name:  {@areYouSure} will be replaced by the value of the areYouSure param in the url.
