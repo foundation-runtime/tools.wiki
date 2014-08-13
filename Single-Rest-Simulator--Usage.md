@@ -1,11 +1,24 @@
+
+README
+
 ************************************************************************************************
+starting:
+
 in the config.properties set the port the simulator will run on
 
 example:
 restSimulator.http.port = 5000
 
+if using sinulator as a .jar call 
+com.cisco.oss.foundation.tools.simulator.rest.startup.SingleRestSimulatorStartup
+
+if using as .rpm start the service
+************************************************************************************************
 
 Usage:
+
+simulator resource (8888 is the port you want to simulate):
+http://HOST:PORT/simulator/8888
 
 The expectedQueryParams will hold now a list of values for each query-param:
 
