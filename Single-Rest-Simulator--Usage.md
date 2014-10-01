@@ -24,7 +24,7 @@ example: http://10.9.34.56:5000/simulator/8888 (10.9.34.56:5000 is the host & po
 
 First thing you need to do is to add a simulator on a specific port you want to simulate:
 
-POST {simulator-root}
+**POST {simulator-root}**
 
 Add Simulator example:
 
@@ -37,7 +37,7 @@ Cache-Control: no-cache
 Add to simulator example:
 This call will add the simulator a response which he'll retrieve if he get's the expected request.
 The expected request and the response are in the body. 
-POST {simulator-root}
+**POST {simulator-root}**
 
 Add an expected behavior to Simulator
 
@@ -58,9 +58,18 @@ Cache-Control: no-cache
   "latencyMs":0
 }
 
+### Delete Simulator
+
+This call will delete the simulator from the simulator-manager
+**DELETE {simulator-root}**
+
+### Get Simulator
+This call will retrieve the simulator with all his expected-request & response that where added to him.
+**GET {simulator-root}**
 
 
-************************************************************************************************
+***
+
 Regular Expressions usage:
 
 Path params: the body will be replaced with path params which match the regex by groups: {$1} first match {$2} second match etc.
@@ -87,8 +96,6 @@ Cache-Control: no-cache
   "responseBody":"household {$1} catalog-item {$2}. (hh={$1})\nI am {@howAreYou}. {@areYouSure}, I am sure",
   "latencyMs":0
 }
-
-
 
 Call the simulator:
 
