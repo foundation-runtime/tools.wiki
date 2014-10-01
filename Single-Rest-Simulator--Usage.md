@@ -20,21 +20,26 @@ Usage:
 example: http://10.9.34.56:5000/simulator/8888 (10.9.34.56:5000 is the host & port the simulator-manager runs on)
 
 
-Add new Simulator
-***
+### Add Simulator
 
 First thing you need to do is to add a simulator on a specific port you want to simulate:
 
 POST {simulator-root}
 
-add simultor example:
+Add Simulator example:
 
 POST /simulator/8888 HTTP/1.1
 Host: localhost:5000
 Cache-Control: no-cache
-_________________________________________
+
+### Add an expected behavior to Simulator
 
 Add to simulator example:
+This call will add the simulator a response which he'll retrieve if he get's the expected request.
+The expected request and the response are in the body. 
+POST {simulator-root}
+
+Add an expected behavior to Simulator
 
 PUT /simulator/8888 HTTP/1.1
 Host: localhost:5000
@@ -53,7 +58,6 @@ Cache-Control: no-cache
   "latencyMs":0
 }
 
-______________________________________________
 
 
 ************************************************************************************************
