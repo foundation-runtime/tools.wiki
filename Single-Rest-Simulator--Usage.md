@@ -1,10 +1,9 @@
-
 README
 
 ************************************************************************************************
 starting:
 
-in the config.properties set the port the simulator will run on
+in the config.properties set the port the simulator-manager will run on
 
 example:
 restSimulator.http.port = 5000
@@ -17,8 +16,16 @@ if using as rpm start the service
 
 Usage:
 
-simulator resource (8888 is the port you want to simulate):
-http://HOST:PORT/simulator/8888
+**{simulator-root}** - this is the root os the simulator-management: /simulator/8888
+example: http://10.9.34.56:5000/simulator/8888 (10.9.34.56:5000 is the host & port the simulator-manager runs on)
+
+
+Add new Simulator
+***
+
+First thing you need to do is to add a simulator on a specific port you want to simulate:
+
+POST {simulator-root}
 
 add simultor example:
 
