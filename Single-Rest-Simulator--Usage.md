@@ -70,7 +70,7 @@ This call will retrieve the simulator with all his expected-request & response t
 
 ***
 
-Regular Expressions usage:
+## **Regular Expressions usage:**
 
 Path params: the body will be replaced with path params which match the regex by groups: {$1} first match {$2} second match etc.
 Query params: the body will be replaced with query params which match the regex by param name:  {@areYouSure} will be replaced by the value of the areYouSure param in the url.
