@@ -1,9 +1,11 @@
 README
 
 ************************************************************************************************
+This project is an HTTP REST simulator.
+
 starting:
 
-in the config.properties set the port the simulator-manager will run on
+In the config.properties set the port the simulator-manager will run on
 
 example:
 restSimulator.http.port = 5000
