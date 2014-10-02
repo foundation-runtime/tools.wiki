@@ -1,9 +1,6 @@
-README
+## ### This project is an HTTP REST simulator.
 
-************************************************************************************************
-This project is an HTTP REST simulator.
-
-starting:
+### starting:
 
 In the config.properties set the port the simulator-manager will run on
 
