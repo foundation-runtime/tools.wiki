@@ -2,7 +2,7 @@
 
 ### starting:
 
-In the config.properties set the port the simulator-manager will run on
+In the config.properties set the port of the simulator-manager. This is the port you will manage your simulators through.
 
 example:
 restSimulator.http.port = 5000
@@ -13,10 +13,8 @@ com.cisco.oss.foundation.tools.simulator.rest.startup.SingleRestSimulatorStartup
 if using as rpm start the service
 ************************************************************************************************
 
-Usage:
-
-**{simulator-root}** - this is the root os the simulator-management: /simulator/8888
-example: http://10.9.34.56:5000/simulator/8888 (10.9.34.56:5000 is the host & port the simulator-manager runs on)
+**{simulator-root}** - this is the root of the simulator-management: /simulator/{port}
+example: http://10.9.34.56:5000/simulator/8888 (10.9.34.56:5000 is the host & port the simulator-manager runs on, and 8888 is the port you want to simulate)
 
 
 ### Add Simulator
