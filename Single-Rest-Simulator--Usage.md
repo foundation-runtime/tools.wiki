@@ -1,4 +1,4 @@
-## ### This project is an HTTP REST simulator.
+### This project is an HTTP REST simulator.
 
 ### starting:
 
