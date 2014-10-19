@@ -36,7 +36,7 @@ This call will add the simulator a response which he'll retrieve if he get's the
 The expected request and the response are in the body. 
 **POST {simulator-root}**
 
-Add an expected behavior to Simulator
+Add an expected behavior to Simulator - example
 
 PUT /simulator/8888 HTTP/1.1
 Host: localhost:5000
@@ -52,8 +52,10 @@ Cache-Control: no-cache
   "responseCode":200,
   "responseHeaders":{"My-Header":"My-Header-Val","Location":"www.google.com"},
   "responseBody":"responseBodyStr",
-  "latencyMs":0
+  "latencyMs":999
 }
+
+In the example above we want that when the simulator gets a GET call to '/expected/url', with the expected headers, the expected query-params and an empty body, he will retrieve 200 with 'responseBodyStr' as the body, the simulator will retrieve the response after a latency of 999 milliseconds. 
 
 ### Delete Simulator
 
