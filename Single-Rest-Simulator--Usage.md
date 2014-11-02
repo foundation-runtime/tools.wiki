@@ -1,5 +1,7 @@
 ### This project is an HTTP REST simulator.
 
+### installing:
+
 ### starting:
 
 In the config.properties set the port of the simulator-manager. This is the port you will manage your simulators through.
