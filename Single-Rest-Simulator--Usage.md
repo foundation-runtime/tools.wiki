@@ -2,7 +2,11 @@
 
 ### installing:
 
-### starting:
+* Download zip/tar.gz file
+### get started
+
+First thing you need to do is to add a simulator on a specific port you want to simulate
+
 
 In the config.properties set the port of the simulator-manager. This is the port you will manage your simulators through.
 
@@ -17,11 +21,6 @@ if using as rpm start the service
 
 **{simulator-root}** - this is the root of the simulator-management: /simulator/{port}
 example: http://10.9.34.56:5000/simulator/8888 (10.9.34.56:5000 is the host & port the simulator-manager runs on, and 8888 is the port you want to simulate)
-
-
-### Add Simulator
-
-First thing you need to do is to add a simulator on a specific port you want to simulate:
 
 ###POST {simulator-root}
 
