@@ -1,22 +1,23 @@
-### This project is an HTTP REST simulator.
+### About This Project
+This project is an HTTP REST simulator.
 
-### installing:
+### Geting Started
 
+### Installing:
 * Download zip/tar.gz file
-### get started
-
-First thing you need to do is to add a simulator on a specific port you want to simulate
-
-
-In the config.properties set the port of the simulator-manager. This is the port you will manage your simulators through.
+* In the config.properties set the port of the simulator-manager. This is the port you will manage your simulators through.
 
 example:
 restSimulator.http.port = 5000
 
-if using the simulator as a .jar call 
-com.cisco.oss.foundation.tools.simulator.rest.startup.SingleRestSimulatorStartup
 
 if using as rpm start the service
+
+### create your simulator
+First thing you need to do is to add a simulator on a specific port you want to simulate
+
+
+
 ************************************************************************************************
 
 **{simulator-root}** - this is the root of the simulator-management: /simulator/{port}
