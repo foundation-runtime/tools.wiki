@@ -1,7 +1,7 @@
 ### About This Project
 This project is an HTTP REST simulator.
 
-### Geting Started
+### Getting Started
 
 ### Installing:
 * Download zip/tar.gz file
