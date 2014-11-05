@@ -3,9 +3,16 @@ This project is an HTTP REST simulator.
 
 ### Getting Started
 
-#### Installing:
+#### Downloading
 * Download zip/tar.gz file from [here](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.cisco.oss.foundation.tools%22%20AND%20a%3A%22singleRestSimulator%22)
-* In the config.properties set the port of the simulator-manager. This is the port you will manage your simulators through.
+
+#### Installing:
+
+##### Maven: take the pom.
+##### Standalone jar:
+* 
+
+In the config.properties set the port of the simulator-manager. This is the port you will manage your simulators through.
 
 example:
 restSimulator.http.port = 5000
