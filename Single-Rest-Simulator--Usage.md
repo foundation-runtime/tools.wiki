@@ -32,19 +32,17 @@ Host: localhost:5000
 Cache-Control: no-cache
 
 
-**POST {simulator-root}**
+### PUT {simulator-root}
 
-### Clear Simulator
+**Clear Simulator**
 This call will remove all the simulator 'expected-responses', the simulator will remain alive - but empty
 
-### Add an expected behavior to Simulator
-
-Add to simulator example:
-This call will add the simulator a response which he'll retrieve if he get's the expected request.
-The expected request and the response are in the body. 
-**POST {simulator-root}**
+**Add an expected behavior to Simulator**
 
 Add an expected behavior to Simulator - example
+
+This call will add the simulator a response which he'll retrieve if he get's the expected request.
+The expected request and the response are in the body. 
 
 PUT /simulator/8888 HTTP/1.1
 Host: localhost:5000
@@ -65,12 +63,12 @@ Cache-Control: no-cache
 
 In the example above we want that when the simulator gets a GET call to '/expected/url', with the expected headers, the expected query-params and an empty body, he will retrieve 200 with 'responseBodyStr' as the body, the simulator will retrieve the response after a latency of 999 milliseconds. 
 
-### Delete Simulator
+### DELETE {simulator-root}
 
 This call will delete the simulator from the simulator-manager
 **DELETE {simulator-root}**
 
-### Get Simulator
+### GET {simulator-root}
 This call will retrieve the simulator with all his expected-request & response that where added to him.
 **GET {simulator-root}**
 
