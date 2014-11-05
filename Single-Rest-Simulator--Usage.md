@@ -31,6 +31,12 @@ POST /simulator/8888 HTTP/1.1
 Host: localhost:5000
 Cache-Control: no-cache
 
+
+**POST {simulator-root}**
+
+### Clear Simulator
+This call will remove all the simulator 'expected-responses', the simulator will remain alive - but empty
+
 ### Add an expected behavior to Simulator
 
 Add to simulator example:
