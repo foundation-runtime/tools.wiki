@@ -23,7 +23,9 @@ example: http://10.9.34.56:5000/simulator/8888 (10.9.34.56:5000 is the host & po
 
 First thing you need to do is to add a simulator on a specific port you want to simulate:
 
-**POST {simulator-root}**
+###POST {simulator-root}
+
+This call will add a new simulator.
 
 Add Simulator example:
 
@@ -37,12 +39,21 @@ Cache-Control: no-cache
 **Clear Simulator**
 This call will remove all the simulator 'expected-responses', the simulator will remain alive - but empty
 
+Clear Simulator example
+
+PUT /simulator/8888 HTTP/1.1
+Host: localhost:5000
+Content-Type: text/plain
+Cache-Control: no-cache
+
+clear
+
 **Add an expected behavior to Simulator**
 
-Add an expected behavior to Simulator - example
-
 This call will add the simulator a response which he'll retrieve if he get's the expected request.
-The expected request and the response are in the body. 
+The expected request and the response are in the body.
+
+Add an expected behavior to Simulator - example 
 
 PUT /simulator/8888 HTTP/1.1
 Host: localhost:5000
@@ -66,11 +77,9 @@ In the example above we want that when the simulator gets a GET call to '/expect
 ### DELETE {simulator-root}
 
 This call will delete the simulator from the simulator-manager
-**DELETE {simulator-root}**
 
 ### GET {simulator-root}
 This call will retrieve the simulator with all his expected-request & response that where added to him.
-**GET {simulator-root}**
 
 
 ***
