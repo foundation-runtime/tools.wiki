@@ -83,6 +83,16 @@ This call will delete the simulator from the simulator-manager
 ### GET {simulator-root}
 This call will retrieve the simulator with all his expected-request & response that where added to him.
 
+***
+{queue} - **{simulator-root}**/queue - this is the root of the simulator-management: /simulator/{port}
+
+### GET {queue}
+
+### POST {queue}
+
+### PUT {queue}
+
+### DELETE {queue}
 
 ***
 
