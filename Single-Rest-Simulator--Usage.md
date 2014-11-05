@@ -3,24 +3,20 @@ This project is an HTTP REST simulator.
 
 ### Getting Started
 
+##### Maven: 
+* take the pom. 
+
 ##### Standalone jar:
 * Download zip/tar.gz file from [here](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.cisco.oss.foundation.tools%22%20AND%20a%3A%22singleRestSimulator%22)
-* run \utils\startSimulator
 
-##### Maven: take the pom.
-
-
-
-In the config.properties set the port of the simulator-manager. This is the port you will manage your simulators through.
-
+* in the etc/config.properties set the port of the simulator-manager. This is the port you will manage your simulators through. The default port is 5000.
 example:
 restSimulator.http.port = 5000
 
+* run \utils\startSimulator
 
-if using as rpm start the service
-
-#### create your first simulator
-First thing you need to do is to add a simulator on a specific port you want to simulate
+* create your first simulator
+  First thing you need to do is to add a simulator on a specific port you want to simulate
 
 
 
