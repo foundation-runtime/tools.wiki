@@ -114,7 +114,7 @@ Cache-Control: no-cache
 {
   "expectedMethod" : "GET",
   "expectedHeaders":{"Sync-Mode":"true","Content-Type":"application/json"},
-  "expectedQueryParams":{"howAreYou":["(\\w*)"],"areYouSure":["(\\w*)"]},
+  "expectedQueryParams":{"howAreYou":["(\\w\*)"],"areYouSure":["(\\w\*)"]},
   "expectedBody":"",
   "expectedUrl":"pps/households/(\\w*)/catalog/(\\w*)",
   "responseCode":200,
