@@ -84,6 +84,13 @@ This call will delete the simulator from the simulator-manager
 This call will retrieve the simulator with all his expected-request & response that where added to him.
 
 ***
+
+The queue is enabled by default, it can be disabled by setting the following configuration:
+restSimulator.queue.enable = false
+
+The size of the queue is by default 100 (it'll save only the 100 last messages), this could by changed by the following configuration:
+restSimulator.queue.maxSize =  
+
 **{queue}** - {simulator-root}/queue - this is the root of the simulator-management: /simulator/{port}
 
 ### GET {queue}
