@@ -105,8 +105,11 @@ restSimulator.queue.maxSize =
 
 ## **Regular Expressions usage:**
 
-Path params: the body will be replaced with path params which match the regex by groups: {$1} first match {$2} second match etc.
-Query params: the body will be replaced with query params which match the regex by param name:  {@areYouSure} will be replaced by the value of the areYouSure param in the url.
+Path params: 
+the body will be replaced with path params which match the regex by groups: {$1} first match {$2} second match etc.
+
+Query params: 
+the body will be replaced with query params which match the regex by param name:  {@areYouSure} will be replaced by the value of the areYouSure param in the url.
 
 
 Example:
@@ -119,7 +122,7 @@ Content-Type: application/json
 Cache-Control: no-cache
 
 {
-  "expectedMethod" : "GET",
+  "expectedMethod" : "GET",  \n
   "expectedHeaders":{"Sync-Mode":"true","Content-Type":"application/json"},
   "expectedQueryParams":{"howAreYou":["(\\w\*)"],"areYouSure":["(\\w\*)"]},
   "expectedBody":"",
